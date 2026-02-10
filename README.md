@@ -14,7 +14,7 @@
 ![Preview 3](S/preview-3.png)
 
 ## 📌 Description
-Responsive videography portfolio website built with HTML and CSS. Showcases video projects and portfolio highlights with modern design and smooth animations.
+videography portfolio website built with HTML and CSS. Showcases video projects and portfolio highlights with modern design.
 
 ## 🛠 Built With
 - HTML
